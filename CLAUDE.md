@@ -4,6 +4,11 @@ Este repositorio es la web del canal de YouTube **Mente En Contexto** (@mentecon
 Además de la web, aquí vive la **fórmula de contenido** del canal. Cualquier agente que
 trabaje en guiones, títulos, ganchos, Shorts, descripciones o ideas de vídeo debe seguirla.
 
+## Al empezar cada sesión
+
+Lee primero `pendientes/contexto-proyecto.md`: es el traspaso con todo lo hecho,
+decidido y pendiente. Al terminar una sesión con avances, actualízalo.
+
 ## Archivos de referencia (leer antes de crear contenido)
 
 - `pendientes/formula-youtube.md` — análisis de los canales modelo (Luis Finance, Homo Curioso),
